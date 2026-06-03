@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Vansh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════ NAVBAR ══════════════════════ -->
+<nav class="navbar navbar-expand-lg navbar-custom">
+  <div class="container">
+    <a class="navbar-brand navbar-logo" href="index.html">V.</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="shorts.html">Shorts</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════ PAGE HERO ══════════════════════ -->
+<section class="projects-hero">
+  <div class="container">
+    <div class="section-eyebrow fade-up fade-up-1">Portfolio</div>
+    <h1 class="section-heading gradient-text fade-up fade-up-2" style="font-size:clamp(2.5rem,6vw,4.5rem);">All Projects</h1>
+    <p class="section-subtext mx-auto fade-up fade-up-3">From cinematic short films to VFX-driven content — every project tells a story.</p>
+  </div>
+</section>
+
+<hr class="glow-line" />
+
+<!-- ══════════════════════ PROJECTS GRID ══════════════════════ -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- 1. Short Film -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/QDhxgHObp-I" allowfullscreen loading="lazy" title="Short Film"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal1">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">Short Film</div>
+            <h3 class="card-title-text">Cinematic Short Film</h3>
+            <p class="card-desc">A narrative-driven short showcasing advanced editing and emotional storytelling.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal1">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 3D Element Integration -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/43omxr4x8Tg" allowfullscreen loading="lazy" title="3D Integration"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal2">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">VFX / 3D</div>
+            <h3 class="card-title-text">3D Element Integration</h3>
+            <p class="card-desc">Seamless compositing of 3D rendered assets into live footage with precision.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal2">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Trailer Edit -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/OKUZ1bnHhkw" allowfullscreen loading="lazy" title="Trailer Edit"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal3">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">Trailer Edit</div>
+            <h3 class="card-title-text">High-Impact Trailer Edit</h3>
+            <p class="card-desc">Cinematic pacing, dynamic cuts, and powerful sound sync in a compelling trailer.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal3">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. VFX Project 01 -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/Rymsd96QFRw" allowfullscreen loading="lazy" title="VFX Project 01"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal4">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">VFX</div>
+            <h3 class="card-title-text">VFX Project 01</h3>
+            <p class="card-desc">Advanced visual effects work featuring compositing, motion tracking, and CGI elements.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal4">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Infographics Animation -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/7PaVc8r6lH0" allowfullscreen loading="lazy" title="Infographics Animation"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal5">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">Motion Graphics</div>
+            <h3 class="card-title-text">Infographics Animation</h3>
+            <p class="card-desc">Dynamic data visualization through clean, engaging motion graphics and animation.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal5">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. VFX Project 02 -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/nsB14dK1bwY" allowfullscreen loading="lazy" title="VFX Project 02"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal6">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">VFX</div>
+            <h3 class="card-title-text">VFX Project 02</h3>
+            <p class="card-desc">Complex visual effects integrating particles, simulations, and environment enhancement.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal6">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. AI Advertisement -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/TCBxG9Tf5rs" allowfullscreen loading="lazy" title="AI Advertisement"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal7">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">Advertisement</div>
+            <h3 class="card-title-text">AI Advertisement</h3>
+            <p class="card-desc">A sleek AI-themed commercial blending futuristic visuals and persuasive storytelling.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal7">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. Logo Animation -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/slo_YUv_a8o" allowfullscreen loading="lazy" title="Logo Animation"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal8">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">Motion Design</div>
+            <h3 class="card-title-text">Logo Animation</h3>
+            <p class="card-desc">Professional brand logo animation with dynamic motion and polished reveal sequence.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal8">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. VFX Project 03 -->
+      <div class="col-lg-4 col-md-6 reveal">
+        <div class="project-card">
+          <div class="project-thumb">
+            <iframe src="https://www.youtube.com/embed/x24ZWnurCxw" allowfullscreen loading="lazy" title="VFX Project 03"></iframe>
+            <div class="project-play-overlay" data-bs-toggle="modal" data-bs-target="#modal9">
+              <div class="play-btn-circle">
+                <i class="bi bi-play-fill" style="font-size:1.4rem; margin-left:3px;"></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="card-category">VFX</div>
+            <h3 class="card-title-text">VFX Project 03</h3>
+            <p class="card-desc">Sophisticated visual effects production pushing the limits of creative post-production.</p>
+            <button class="btn-card" data-bs-toggle="modal" data-bs-target="#modal9">
+              Watch Now
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ══════════════════════ MODALS ══════════════════════ -->
+<!-- Modal helper macro: repeated for each project -->
+<div class="modal fade" id="modal1" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cinematic Short Film</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/QDhxgHObp-I?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal2" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">3D Element Integration</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/43omxr4x8Tg?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal3" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">High-Impact Trailer Edit</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/OKUZ1bnHhkw?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal4" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">VFX Project 01</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/Rymsd96QFRw?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal5" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Infographics Animation</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/7PaVc8r6lH0?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal6" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">VFX Project 02</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/nsB14dK1bwY?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal7" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">AI Advertisement</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/TCBxG9Tf5rs?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal8" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Logo Animation</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/slo_YUv_a8o?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal9" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">VFX Project 03</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-video-wrap">
+          <iframe src="https://www.youtube.com/embed/x24ZWnurCxw?autoplay=1" allowfullscreen allow="autoplay"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════ FOOTER ══════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">V.</div>
+        <p class="footer-tagline">Video Editor &amp; VFX Artist</p>
+        <div class="footer-contact-line">
+          <i class="bi bi-envelope" style="color:var(--accent)"></i>
+          <a href="mailto:vanshdhamija9625@gmail.com">vanshdhamija9625@gmail.com</a>
+        </div>
+        <div class="footer-contact-line">
+          <i class="bi bi-telephone" style="color:var(--accent)"></i>
+          <a href="tel:9625483870">9625483870</a>
+        </div>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://www.instagram.com/van_sh_0752" target="_blank" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.youtube.com/@Vanshdhamijaa" target="_blank" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.behance.net/vanshv3" target="_blank" class="footer-social-btn"><i class="bi bi-behance"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 offset-lg-2">
+        <p class="footer-tagline" style="font-weight:600;color:#fff;">Navigation</p>
+        <a class="footer-nav-link" href="index.html">Home</a>
+        <a class="footer-nav-link" href="about.html">About</a>
+        <a class="footer-nav-link" href="projects.html">Projects</a>
+        <a class="footer-nav-link" href="shorts.html">Shorts</a>
+        <a class="footer-nav-link" href="contact.html">Contact</a>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <p class="footer-tagline" style="font-weight:600;color:#fff;">Connect</p>
+        <a class="footer-nav-link" href="https://www.instagram.com/van_sh_0752" target="_blank"><i class="bi bi-instagram me-2"></i>Instagram</a>
+        <a class="footer-nav-link" href="https://www.youtube.com/@Vanshdhamijaa" target="_blank"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        <a class="footer-nav-link" href="https://www.behance.net/vanshv3" target="_blank"><i class="bi bi-behance me-2"></i>Behance</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 <span style="color:var(--accent)">Vansh</span>. All rights reserved.</p>
+      <p class="footer-copy">Crafted with <i class="bi bi-heart-fill" style="color:var(--accent)"></i> for cinematic storytelling.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
